@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ديواني للشعراء</title>
+<meta name="claude:search" content="تطبيق عربي لكتابة الدواوين الشعرية: رف للدواوين بأغلفتها، ومحرر أبيات بالصدر والعجز والردّة مع شريط تشكيل، وإعدادات كاملة للصفحات والخطوط والغلاف. وفيه دليل استخدام مصوّر. يصدّر الديوان PDF جاهزاً للطباعة، ويصدّره إلى Word ويستورده بعد التعديل. Arabic poetry book editor, diwan maker and typesetter in crimson and white.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8e1230">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ديواني">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app"><header class="top"><div class="in"><h1>ديواني</h1></div></header><main class="wrap"><p class="dim" id="boot">يفتح الرف…</p></main></div>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="fdocx" hidden accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+<input type="file" id="fjson" hidden accept=".json,application/json">
+<script>
+/* إذا لم يبدأ التطبيق نوضح السبب بدل شاشة فارغة */
+addEventListener('error', function (e) { var b = document.getElementById('boot'); if (b) b.textContent = 'لم يفتح التطبيق. حدّث الصفحة، وتأكد أن نظام الجوال والمتصفح محدّثان (آيفون: iOS 17.5 أو أحدث).'; }, true);
+</script>
+<script type="module" src="js/ui.js"></script>
+</body>
+</html>
